@@ -35,11 +35,11 @@ MonoBehaviour:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
   m_Enabled: 1
-  m_EditorHideFlags: 1
+  m_EditorHideFlags: 0
   m_Script: {fileID: 12015, guid: 0000000000000000e000000000000000, type: 0}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_MinSize: {x: 200, y: 200}
+  m_MinSize: {x: 50, y: 50}
   m_MaxSize: {x: 4000, y: 4000}
   m_TitleContent:
     m_Text: Game
@@ -63,12 +63,10 @@ MonoBehaviour:
     m_SaveData: []
     m_ContainerData: []
     m_OverlaysVisible: 1
-  m_SerializedViewNames:
-  - UnityEditor.DeviceSimulation.SimulatorWindow
-  m_SerializedViewValues:
-  - E:\Unity projects\Hashashin\Library\PlayModeViewStates\bec09393d9e4e8040ba096af548609e4
+  m_SerializedViewNames: []
+  m_SerializedViewValues: []
   m_PlayModeViewName: GameView
-  m_ShowGizmos: 1
+  m_ShowGizmos: 0
   m_TargetDisplay: 0
   m_ClearColor: {r: 0, g: 0, b: 0, a: 0}
   m_TargetSize: {x: 893.75, y: 378.24997}
@@ -78,7 +76,7 @@ MonoBehaviour:
   m_EnterPlayModeBehavior: 0
   m_UseMipMap: 0
   m_VSyncEnabled: 0
-  m_Gizmos: 1
+  m_Gizmos: 0
   m_Stats: 0
   m_SelectedSizes: 00000000000000000000000000000000000000000000000000000000000000000000000000000000
   m_ZoomArea:
@@ -98,7 +96,7 @@ MonoBehaviour:
     m_HSlider: 0
     m_VSlider: 0
     m_IgnoreScrollWheelUntilClicked: 0
-    m_EnableMouseInput: 1
+    m_EnableMouseInput: 0
     m_EnableSliderZoomHorizontal: 0
     m_EnableSliderZoomVertical: 0
     m_UniformScale: 1
@@ -109,18 +107,18 @@ MonoBehaviour:
       y: 21
       width: 715
       height: 302.59998
-    m_Scale: {x: 1, y: 1}
-    m_Translation: {x: 357.5, y: 151.29999}
+    m_Scale: {x: 6.25, y: 6.25}
+    m_Translation: {x: 357.49997, y: 151.29997}
     m_MarginLeft: 0
     m_MarginRight: 0
     m_MarginTop: 0
     m_MarginBottom: 0
     m_LastShownAreaInsideMargins:
       serializedVersion: 2
-      x: -357.5
-      y: -151.29999
-      width: 715
-      height: 302.59998
+      x: -57.199997
+      y: -24.207996
+      width: 114.4
+      height: 48.415997
     m_MinimalGUI: 1
   m_defaultScale: 1
   m_LastWindowPixelSize: {x: 893.75, y: 404.49997}
@@ -182,7 +180,7 @@ MonoBehaviour:
   - {fileID: 5}
   - {fileID: 6}
   m_Selected: 0
-  m_LastSelected: 1
+  m_LastSelected: 0
 --- !u!114 &5
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -762,9 +760,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: -0.63497955, y: -3.745071, z: 0.047004502}
+    m_Target: {x: 124.35709, y: 297.2517, z: -0.15935639}
     speed: 2
-    m_Value: {x: -0.63497955, y: -3.745071, z: 0.047004502}
+    m_Value: {x: 124.35709, y: 297.2517, z: -0.15935639}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -814,9 +812,9 @@ MonoBehaviour:
     speed: 2
     m_Value: {x: 0, y: 0, z: 0, w: 1}
   m_Size:
-    m_Target: 5.2987394
+    m_Target: 25.933424
     speed: 2
-    m_Value: 5.2987394
+    m_Value: 25.933424
   m_Ortho:
     m_Target: 1
     speed: 2
@@ -975,14 +973,14 @@ MonoBehaviour:
     y: 367.2
     width: 716
     height: 349.59998
-  m_MinSize: {x: 201, y: 226}
+  m_MinSize: {x: 51, y: 76}
   m_MaxSize: {x: 4001, y: 4026}
   m_ActualView: {fileID: 2}
   m_Panes:
-  - {fileID: 2}
   - {fileID: 8}
-  m_Selected: 0
-  m_LastSelected: 1
+  - {fileID: 2}
+  m_Selected: 1
+  m_LastSelected: 0
 --- !u!114 &8
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -1021,7 +1019,7 @@ MonoBehaviour:
     m_OverlaysVisible: 1
   m_LockTracker:
     m_IsLocked: 0
-  m_LastSelectedObjectID: -1272
+  m_LastSelectedObjectID: 45358
 --- !u!114 &9
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -1046,7 +1044,7 @@ MonoBehaviour:
   m_MinSize: {x: 100, y: 100}
   m_MaxSize: {x: 8096, y: 16192}
   vertical: 1
-  controlID: 252
+  controlID: 1975
   draggingID: 0
 --- !u!114 &10
 MonoBehaviour:
@@ -1067,8 +1065,8 @@ MonoBehaviour:
     y: 0
     width: 447.19995
     height: 383.2
-  m_MinSize: {x: 201, y: 226}
-  m_MaxSize: {x: 4001, y: 4026}
+  m_MinSize: {x: 202, y: 226}
+  m_MaxSize: {x: 4002, y: 4026}
   m_ActualView: {fileID: 11}
   m_Panes:
   - {fileID: 11}
@@ -1113,9 +1111,9 @@ MonoBehaviour:
   m_SceneHierarchy:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
-      m_SelectedIDs: 92550000
-      m_LastClickedID: 0
-      m_ExpandedIDs: 0afbffff
+      m_SelectedIDs: 2eb10000
+      m_LastClickedID: 45358
+      m_ExpandedIDs: 0afbffff58b10000
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -1213,7 +1211,7 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 1
     m_Folders:
-    - Assets/Scripts/Player
+    - Assets/Scenes/Levels
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -1223,16 +1221,16 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 52
   m_LastFolders:
-  - Assets/Scripts/Player
+  - Assets/Scenes/Levels
   m_LastFoldersGridSize: 52
   m_LastProjectPath: E:\Unity projects\Hashashin
   m_LockTracker:
     m_IsLocked: 0
   m_FolderTreeState:
     scrollPos: {x: 0, y: 0}
-    m_SelectedIDs: d8b60000
-    m_LastClickedID: 46808
-    m_ExpandedIDs: 00000000d6b30000d8b30000dab30000dcb30000bcb5000000ca9a3b
+    m_SelectedIDs: 00b50000
+    m_LastClickedID: 46336
+    m_ExpandedIDs: 0000000022b3000024b3000026b3000028b3000002b5000000ca9a3b
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1261,7 +1259,7 @@ MonoBehaviour:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs: 
     m_LastClickedID: 0
-    m_ExpandedIDs: 00000000d6b30000d8b30000dab30000dcb3000000ca9a3b
+    m_ExpandedIDs: 0000000024b3000026b3000028b3000002b5000000ca9a3b
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1287,9 +1285,9 @@ MonoBehaviour:
       m_Icon: {fileID: 0}
       m_ResourceFile: 
   m_ListAreaState:
-    m_SelectedInstanceIDs: 92550000
-    m_LastClickedInstanceID: 21906
-    m_HadKeyboardFocusLastEvent: 1
+    m_SelectedInstanceIDs: 2eb10000
+    m_LastClickedInstanceID: 45358
+    m_HadKeyboardFocusLastEvent: 0
     m_ExpandedInstanceIDs: dee2000070e400002ab50000d4b5000038b5000094bb0000f0cd0000d8b700004cd0000068c80000c6b80000dab300001cb4000006b40000c4bf00007eb50000f2b4000094b50000e6b4000000000000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
