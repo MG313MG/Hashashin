@@ -1,0 +1,712 @@
+fileFormatVersion: 2
+guid: 3372ef72df352fe41b98d6dcff27c28e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4252304058194562580
+    second: wind_SpriteSheet_Deadpng_0
+  - first:
+      213: 4631956369614089940
+    second: wind_SpriteSheet_Deadpng_1
+  - first:
+      213: -2095225698798671639
+    second: wind_SpriteSheet_Deadpng_2
+  - first:
+      213: 6925509756211626390
+    second: wind_SpriteSheet_Deadpng_3
+  - first:
+      213: 1066766567755045883
+    second: wind_SpriteSheet_Deadpng_4
+  - first:
+      213: -3137893913120329045
+    second: wind_SpriteSheet_Deadpng_5
+  - first:
+      213: -3585753637787741154
+    second: wind_SpriteSheet_Deadpng_6
+  - first:
+      213: -6136238714916308523
+    second: wind_SpriteSheet_Deadpng_7
+  - first:
+      213: -8028817063651225780
+    second: wind_SpriteSheet_Deadpng_8
+  - first:
+      213: 5714759532698070395
+    second: wind_SpriteSheet_Deadpng_9
+  - first:
+      213: -6904515401871576868
+    second: wind_SpriteSheet_Deadpng_10
+  - first:
+      213: -9016753390058631297
+    second: wind_SpriteSheet_Deadpng_11
+  - first:
+      213: -7511114351675854527
+    second: wind_SpriteSheet_Deadpng_12
+  - first:
+      213: -5399955351312370384
+    second: wind_SpriteSheet_Deadpng_13
+  - first:
+      213: -6545112366400636317
+    second: wind_SpriteSheet_Deadpng_14
+  - first:
+      213: 2916834279281331915
+    second: wind_SpriteSheet_Deadpng_15
+  - first:
+      213: -8263411085105074800
+    second: wind_SpriteSheet_Deadpng_16
+  - first:
+      213: -199094976788125038
+    second: wind_SpriteSheet_Deadpng_17
+  - first:
+      213: 3010630228136671850
+    second: wind_SpriteSheet_Deadpng_18
+  - first:
+      213: 2481778886802408217
+    second: wind_SpriteSheet_Deadpng_19
+  - first:
+      213: -59286881742549508
+    second: wind_SpriteSheet_Deadpng_20
+  - first:
+      213: -5752562437449127393
+    second: wind_SpriteSheet_Deadpng_21
+  - first:
+      213: -8975573925099929195
+    second: wind_SpriteSheet_Deadpng_22
+  - first:
+      213: 441468519384100202
+    second: wind_SpriteSheet_Deadpng_23
+  - first:
+      213: -3490386582067325464
+    second: wind_SpriteSheet_Deadpng_24
+  - first:
+      213: 5379722070255800162
+    second: wind_SpriteSheet_Deadpng_25
+  - first:
+      213: -4303874164439578058
+    second: wind_SpriteSheet_Deadpng_26
+  - first:
+      213: 5851399214547050108
+    second: wind_SpriteSheet_Deadpng_27
+  - first:
+      213: -8969166348220691683
+    second: wind_SpriteSheet_Deadpng_28
+  - first:
+      213: -3295268286069747939
+    second: wind_SpriteSheet_Deadpng_29
+  - first:
+      213: 158345916268622781
+    second: wind_SpriteSheet_Deadpng_30
+  - first:
+      213: 1756121432130959326
+    second: wind_SpriteSheet_Deadpng_31
+  - first:
+      213: -6671505544908445784
+    second: wind_SpriteSheet_Deadpng_32
+  - first:
+      213: 1130142397175739769
+    second: wind_SpriteSheet_Deadpng_33
+  - first:
+      213: -288598521283264769
+    second: wind_SpriteSheet_Deadpng_34
+  - first:
+      213: 7397842598173545274
+    second: wind_SpriteSheet_Deadpng_35
+  - first:
+      213: -236442947222955341
+    second: wind_SpriteSheet_Deadpng_36
+  - first:
+      213: 7639896756456666957
+    second: wind_SpriteSheet_Deadpng_37
+  - first:
+      213: -6884419894164831019
+    second: wind_SpriteSheet_Deadpng_38
+  - first:
+      213: -7041607398568690912
+    second: wind_SpriteSheet_Deadpng_39
+  - first:
+      213: -5371359330359168898
+    second: wind_SpriteSheet_Deadpng_40
+  - first:
+      213: -6836315081635634174
+    second: wind_SpriteSheet_Deadpng_41
+  - first:
+      213: 7347300267414710578
+    second: wind_SpriteSheet_Deadpng_42
+  - first:
+      213: -1669713076302066930
+    second: wind_SpriteSheet_Deadpng_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: wind_SpriteSheet_Deadpng_1
+      rect:
+        serializedVersion: 2
+        x: 3706
+        y: 0
+        width: 68
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dea4f9e6c3084040800000000000000
+      internalID: 4631956369614089940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_SpriteSheet_Deadpng_2
+      rect:
+        serializedVersion: 2
+        x: 4033
+        y: 0
+        width: 37
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e8e5d2f3534ce2e0800000000000000
+      internalID: -2095225698798671639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_SpriteSheet_Deadpng_3
+      rect:
+        serializedVersion: 2
+        x: 4332
+        y: 0
+        width: 45
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6910f7b2e6a5c1060800000000000000
+      internalID: 6925509756211626390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_SpriteSheet_Deadpng_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 35
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f497a4b69e39090800000000000000
+      internalID: -8028817063651225780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_SpriteSheet_Deadpng_9
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 0
+        width: 32
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7dee335487ee4f40800000000000000
+      internalID: 5714759532698070395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_SpriteSheet_Deadpng_10
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 0
+        width: 29
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd03b3dd2db3e20a0800000000000000
+      internalID: -6904515401871576868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_SpriteSheet_Deadpng_11
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 0
+        width: 30
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f8146809e0ed280800000000000000
+      internalID: -9016753390058631297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_SpriteSheet_Deadpng_12
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 30
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 141b501fa4923c790800000000000000
+      internalID: -7511114351675854527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_SpriteSheet_Deadpng_13
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 0
+        width: 30
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0357e0ad7318f05b0800000000000000
+      internalID: -5399955351312370384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_SpriteSheet_Deadpng_14
+      rect:
+        serializedVersion: 2
+        x: 1721
+        y: 0
+        width: 36
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36a7ca1faf61b25a0800000000000000
+      internalID: -6545112366400636317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_SpriteSheet_Deadpng_15
+      rect:
+        serializedVersion: 2
+        x: 2001
+        y: 0
+        width: 44
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bce0f3da25daa7820800000000000000
+      internalID: 2916834279281331915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_SpriteSheet_Deadpng_16
+      rect:
+        serializedVersion: 2
+        x: 2289
+        y: 0
+        width: 45
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09d69474667725d80800000000000000
+      internalID: -8263411085105074800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_SpriteSheet_Deadpng_17
+      rect:
+        serializedVersion: 2
+        x: 2577
+        y: 0
+        width: 45
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29aaaf76c2cac3df0800000000000000
+      internalID: -199094976788125038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_SpriteSheet_Deadpng_18
+      rect:
+        serializedVersion: 2
+        x: 2865
+        y: 0
+        width: 45
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6ab322dd38e7c920800000000000000
+      internalID: 3010630228136671850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_SpriteSheet_Deadpng_19
+      rect:
+        serializedVersion: 2
+        x: 3100
+        y: 0
+        width: 97
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9130cee9fbc017220800000000000000
+      internalID: 2481778886802408217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_SpriteSheet_Deadpng_20
+      rect:
+        serializedVersion: 2
+        x: 3406
+        y: 0
+        width: 78
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfd05e925ee5d2ff0800000000000000
+      internalID: -59286881742549508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_SpriteSheet_Deadpng_37
+      rect:
+        serializedVersion: 2
+        x: 4622
+        y: 0
+        width: 83
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4732414f9d560a60800000000000000
+      internalID: 7639896756456666957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_SpriteSheet_Deadpng_42
+      rect:
+        serializedVersion: 2
+        x: 5198
+        y: 0
+        width: 14
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 239e2616aaad6f560800000000000000
+      internalID: 7347300267414710578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_SpriteSheet_Dead_0
+      rect:
+        serializedVersion: 2
+        x: 4910
+        y: 0
+        width: 93
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e359861006d25224084d9c035ac64161
+      internalID: -215999213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ec95dfd98dadfd740bbb608a0eba08a4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      wind_SpriteSheet_Dead_0: -215999213
+      wind_SpriteSheet_Deadpng_0: 4252304058194562580
+      wind_SpriteSheet_Deadpng_1: 4631956369614089940
+      wind_SpriteSheet_Deadpng_10: -6904515401871576868
+      wind_SpriteSheet_Deadpng_11: -9016753390058631297
+      wind_SpriteSheet_Deadpng_12: -7511114351675854527
+      wind_SpriteSheet_Deadpng_13: -5399955351312370384
+      wind_SpriteSheet_Deadpng_14: -6545112366400636317
+      wind_SpriteSheet_Deadpng_15: 2916834279281331915
+      wind_SpriteSheet_Deadpng_16: -8263411085105074800
+      wind_SpriteSheet_Deadpng_17: -199094976788125038
+      wind_SpriteSheet_Deadpng_18: 3010630228136671850
+      wind_SpriteSheet_Deadpng_19: 2481778886802408217
+      wind_SpriteSheet_Deadpng_2: -2095225698798671639
+      wind_SpriteSheet_Deadpng_20: -59286881742549508
+      wind_SpriteSheet_Deadpng_21: -5752562437449127393
+      wind_SpriteSheet_Deadpng_22: -8975573925099929195
+      wind_SpriteSheet_Deadpng_23: 441468519384100202
+      wind_SpriteSheet_Deadpng_24: -3490386582067325464
+      wind_SpriteSheet_Deadpng_25: 5379722070255800162
+      wind_SpriteSheet_Deadpng_26: -4303874164439578058
+      wind_SpriteSheet_Deadpng_27: 5851399214547050108
+      wind_SpriteSheet_Deadpng_28: -8969166348220691683
+      wind_SpriteSheet_Deadpng_29: -3295268286069747939
+      wind_SpriteSheet_Deadpng_3: 6925509756211626390
+      wind_SpriteSheet_Deadpng_30: 158345916268622781
+      wind_SpriteSheet_Deadpng_31: 1756121432130959326
+      wind_SpriteSheet_Deadpng_32: -6671505544908445784
+      wind_SpriteSheet_Deadpng_33: 1130142397175739769
+      wind_SpriteSheet_Deadpng_34: -288598521283264769
+      wind_SpriteSheet_Deadpng_35: 7397842598173545274
+      wind_SpriteSheet_Deadpng_36: -236442947222955341
+      wind_SpriteSheet_Deadpng_37: 7639896756456666957
+      wind_SpriteSheet_Deadpng_38: -6884419894164831019
+      wind_SpriteSheet_Deadpng_39: -7041607398568690912
+      wind_SpriteSheet_Deadpng_4: 1066766567755045883
+      wind_SpriteSheet_Deadpng_40: -5371359330359168898
+      wind_SpriteSheet_Deadpng_41: -6836315081635634174
+      wind_SpriteSheet_Deadpng_42: 7347300267414710578
+      wind_SpriteSheet_Deadpng_43: -1669713076302066930
+      wind_SpriteSheet_Deadpng_5: -3137893913120329045
+      wind_SpriteSheet_Deadpng_6: -3585753637787741154
+      wind_SpriteSheet_Deadpng_7: -6136238714916308523
+      wind_SpriteSheet_Deadpng_8: -8028817063651225780
+      wind_SpriteSheet_Deadpng_9: 5714759532698070395
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
