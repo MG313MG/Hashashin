@@ -225,13 +225,29 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 76602373313820679, guid: 668f202ffc3c50f40ba7af4ae11a92a9, type: 3}
+      propertyPath: m_Size.y
+      value: 0.2872123
+      objectReference: {fileID: 0}
+    - target: {fileID: 76602373313820679, guid: 668f202ffc3c50f40ba7af4ae11a92a9, type: 3}
+      propertyPath: m_Offset.x
+      value: 0.016301097
+      objectReference: {fileID: 0}
+    - target: {fileID: 76602373313820679, guid: 668f202ffc3c50f40ba7af4ae11a92a9, type: 3}
+      propertyPath: m_Offset.y
+      value: -0.305396
+      objectReference: {fileID: 0}
+    - target: {fileID: 3868166891597240072, guid: 668f202ffc3c50f40ba7af4ae11a92a9, type: 3}
+      propertyPath: Animation_B_A3
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7058190851276497460, guid: 668f202ffc3c50f40ba7af4ae11a92a9, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.15
+      value: -0.139
       objectReference: {fileID: 0}
     - target: {fileID: 7058190851276497460, guid: 668f202ffc3c50f40ba7af4ae11a92a9, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -3.75
+      value: -3.807
       objectReference: {fileID: 0}
     - target: {fileID: 7058190851276497460, guid: 668f202ffc3c50f40ba7af4ae11a92a9, type: 3}
       propertyPath: m_LocalPosition.z

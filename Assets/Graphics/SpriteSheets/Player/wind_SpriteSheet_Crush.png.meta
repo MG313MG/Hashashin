@@ -1,34 +1,34 @@
 fileFormatVersion: 2
-guid: fa6a020282a1b5e48a484a91ee6a691a
+guid: 1e8a2fcd9892db845aa071ac0c920fef
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -1826419937300795172
-    second: wind_SpriteSheet_Crush_0
+      213: 2681030004342835221
+    second: wind_SpriteSheet_Crush 1_0
   - first:
-      213: 4788403420618736646
-    second: wind_SpriteSheet_Crush_1
+      213: -909860995650849314
+    second: wind_SpriteSheet_Crush 1_1
   - first:
-      213: 2899718455756766961
-    second: wind_SpriteSheet_Crush_2
+      213: -7543583081684125940
+    second: wind_SpriteSheet_Crush 1_2
   - first:
-      213: -4001683642104830162
-    second: wind_SpriteSheet_Crush_3
+      213: -7176104965549591575
+    second: wind_SpriteSheet_Crush 1_3
   - first:
-      213: 8480272603949382047
-    second: wind_SpriteSheet_Crush_4
+      213: 845849489546552751
+    second: wind_SpriteSheet_Crush 1_4
   - first:
-      213: 3045572503068561277
-    second: wind_SpriteSheet_Crush_5
+      213: -6400219067606438070
+    second: wind_SpriteSheet_Crush 1_5
   - first:
-      213: -1600420080874609545
-    second: wind_SpriteSheet_Crush_6
+      213: 8855498218903604340
+    second: wind_SpriteSheet_Crush 1_6
   - first:
-      213: -3890122008836693456
-    second: wind_SpriteSheet_Crush_7
+      213: 6548001754609301378
+    second: wind_SpriteSheet_Crush 1_7
   - first:
-      213: 7673970592018611518
-    second: wind_SpriteSheet_Crush_8
+      213: 8493157234638138536
+    second: wind_SpriteSheet_Crush 1_8
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -124,10 +124,32 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: wind_SpriteSheet_Crush_0
+      name: wind_SpriteSheet_Crush 1_0
       rect:
         serializedVersion: 2
-        x: 0
+        x: 23
+        y: 0
+        width: 36
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 518c401959ee43520800000000000000
+      internalID: 2681030004342835221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_SpriteSheet_Crush 1_1
+      rect:
+        serializedVersion: 2
+        x: 310
         y: 0
         width: 35
         height: 115
@@ -139,39 +161,17 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: cd0be7a6eb047a6e0800000000000000
-      internalID: -1826419937300795172
+      spriteID: ed57f3fbe368f53f0800000000000000
+      internalID: -909860995650849314
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: wind_SpriteSheet_Crush_1
+      name: wind_SpriteSheet_Crush 1_2
       rect:
         serializedVersion: 2
-        x: 286
-        y: 0
-        width: 35
-        height: 115
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 604ce3f7a83d37240800000000000000
-      internalID: 4788403420618736646
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: wind_SpriteSheet_Crush_2
-      rect:
-        serializedVersion: 2
-        x: 572
+        x: 596
         y: 0
         width: 33
         height: 115
@@ -183,17 +183,17 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 1feb608729edd3820800000000000000
-      internalID: 2899718455756766961
+      spriteID: c073292a72fcf4790800000000000000
+      internalID: -7543583081684125940
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: wind_SpriteSheet_Crush_3
+      name: wind_SpriteSheet_Crush 1_3
       rect:
         serializedVersion: 2
-        x: 858
+        x: 882
         y: 0
         width: 34
         height: 115
@@ -205,17 +205,17 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e27a9d8ede92778c0800000000000000
-      internalID: -4001683642104830162
+      spriteID: 9e3ff71fd8a596c90800000000000000
+      internalID: -7176104965549591575
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: wind_SpriteSheet_Crush_4
+      name: wind_SpriteSheet_Crush 1_4
       rect:
         serializedVersion: 2
-        x: 1145
+        x: 1169
         y: 0
         width: 37
         height: 115
@@ -227,17 +227,17 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f9931ecb00bffa570800000000000000
-      internalID: 8480272603949382047
+      spriteID: fa52ed511af0dbb00800000000000000
+      internalID: 845849489546552751
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: wind_SpriteSheet_Crush_5
+      name: wind_SpriteSheet_Crush 1_5
       rect:
         serializedVersion: 2
-        x: 1435
+        x: 1459
         y: 0
         width: 35
         height: 115
@@ -249,17 +249,17 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d7f491f2e0c044a20800000000000000
-      internalID: 3045572503068561277
+      spriteID: a4fe2a6faaadd27a0800000000000000
+      internalID: -6400219067606438070
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: wind_SpriteSheet_Crush_6
+      name: wind_SpriteSheet_Crush 1_6
       rect:
         serializedVersion: 2
-        x: 1725
+        x: 1749
         y: 0
         width: 46
         height: 115
@@ -271,17 +271,17 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 77421147a6a2ac9e0800000000000000
-      internalID: -1600420080874609545
+      spriteID: 47c8ade26bc05ea70800000000000000
+      internalID: 8855498218903604340
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: wind_SpriteSheet_Crush_8
+      name: wind_SpriteSheet_Crush 1_8
       rect:
         serializedVersion: 2
-        x: 2014
+        x: 2038
         y: 0
         width: 39
         height: 115
@@ -293,8 +293,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e3d3012589b6f7a60800000000000000
-      internalID: 7673970592018611518
+      spriteID: 8ac25289181cdd570800000000000000
+      internalID: 8493157234638138536
       vertices: []
       indices: 
       edges: []
@@ -303,7 +303,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: e2a37a01e70fc8a48ba4cf7ed7ecf62f
+    spriteID: 37db786887c238a4c9dcf86fb721df5c
     internalID: 0
     vertices: []
     indices: 
@@ -313,15 +313,15 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      wind_SpriteSheet_Crush_0: -1826419937300795172
-      wind_SpriteSheet_Crush_1: 4788403420618736646
-      wind_SpriteSheet_Crush_2: 2899718455756766961
-      wind_SpriteSheet_Crush_3: -4001683642104830162
-      wind_SpriteSheet_Crush_4: 8480272603949382047
-      wind_SpriteSheet_Crush_5: 3045572503068561277
-      wind_SpriteSheet_Crush_6: -1600420080874609545
-      wind_SpriteSheet_Crush_7: -3890122008836693456
-      wind_SpriteSheet_Crush_8: 7673970592018611518
+      wind_SpriteSheet_Crush 1_0: 2681030004342835221
+      wind_SpriteSheet_Crush 1_1: -909860995650849314
+      wind_SpriteSheet_Crush 1_2: -7543583081684125940
+      wind_SpriteSheet_Crush 1_3: -7176104965549591575
+      wind_SpriteSheet_Crush 1_4: 845849489546552751
+      wind_SpriteSheet_Crush 1_5: -6400219067606438070
+      wind_SpriteSheet_Crush 1_6: 8855498218903604340
+      wind_SpriteSheet_Crush 1_7: 6548001754609301378
+      wind_SpriteSheet_Crush 1_8: 8493157234638138536
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

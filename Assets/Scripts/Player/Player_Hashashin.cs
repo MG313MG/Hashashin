@@ -20,6 +20,7 @@ public class Player_Hashashin : MonoBehaviour
         dash,
         roll,
         defence,
+        sit,
         hurt,
         dead,
     }
@@ -37,6 +38,7 @@ public class Player_Hashashin : MonoBehaviour
     [SerializeField] private float Animation_F_JF_JA;
     [SerializeField] private bool Animation_B_HD;
     [SerializeField] private bool Animation_B_JF_JA;
+    [SerializeField] private bool Animation_B_Crush;
     [SerializeField] private bool Animation_B_R;
     [SerializeField] private bool Animation_B_D;
     [SerializeField] private bool Animation_B_A1;
@@ -44,12 +46,14 @@ public class Player_Hashashin : MonoBehaviour
     [SerializeField] private bool Animation_B_A3;
     [Header("Layers")]
     [SerializeField] private LayerMask Ground_Layer;
+    [SerializeField] private LayerMask Platform_Layer;
     [Header("CheckDistances")]
     [SerializeField] private float GroundCheckDistance;
     [SerializeField] private float WallCheckDistance;
     [Header("Boolians")]
     [SerializeField] private bool FaceRight;
     [SerializeField] private bool isGround;
+    [SerializeField] private bool isPlatform;
     [SerializeField] private bool isWall;
     [SerializeField] private bool Right_Click_is_Down;
     [SerializeField] private bool Left_CTRL_is_Down;
@@ -105,11 +109,14 @@ public class Player_Hashashin : MonoBehaviour
 
         Handle_Roll();
 
-        Handle_Defence();
+        if(Input.GetKeyDown(KeyCode.LeftControl))
+            Handle_Defence();
 
-        Handle_Jumping_and_Falling();
+        if(Input.GetKeyDown(KeyCode.Space))
+            Handle_Jumping_and_Falling();
 
-        Handle_Attaks();
+        if (Input.GetMouseButtonDown(0))
+            Handle_Attaks();
 
         Switch_On_Mods();
     }
@@ -159,6 +166,7 @@ public class Player_Hashashin : MonoBehaviour
         anim.SetBool("B_Jump_Fall_J-Attak", Animation_B_JF_JA);
         anim.SetBool("B_Roll", Animation_B_R);
         anim.SetBool("B_Defence", Animation_B_D);
+        anim.SetBool("B_Crush",Animation_B_Crush);
         anim.SetBool("B_A1", Animation_B_A1);
         anim.SetBool("B_A2", Animation_B_A2);
         anim.SetBool("B_A3", Animation_B_A3);
@@ -215,6 +223,9 @@ public class Player_Hashashin : MonoBehaviour
                 Animation_B_A3 = true;
                 StartCoroutine(Set_False_B_A3());
                 break;
+            case Player_Hashashin_Mode.sit:
+                Animation_F_IWR = 2;
+                break;
         }
     }
 
@@ -262,10 +273,14 @@ public class Player_Hashashin : MonoBehaviour
             if (Can_Jump)
             {
                 player_mode = Player_Hashashin_Mode.jump_fall_jump_attak;
-                rb.linearVelocity = new Vector2(rb.linearVelocity.x, Jump);
+                rb.linearVelocity = new Vector2(Speed, Jump);
             }
             Can_Jump = false;
         }
+        if (Input.GetKeyDown(KeyCode.A) && !isGround)
+            Speed = 6;
+        if (Input.GetKeyDown(KeyCode.D) && !isGround)
+            Speed = 6;
     }
 
     private void Handle_Defence()
@@ -315,6 +330,7 @@ public class Player_Hashashin : MonoBehaviour
     private void HandleCollisions()
     {
         isGround = Physics2D.Raycast(new Vector2(transform.position.x, transform.position.y - 0.8f), Vector2.down, GroundCheckDistance, Ground_Layer);
+        isPlatform = Physics2D.Raycast(new Vector2(transform.position.x, transform.position.y - 0.8f), Vector2.down, GroundCheckDistance, Platform_Layer);
     }
 
     private void SetFace()
@@ -384,6 +400,8 @@ public class Player_Hashashin : MonoBehaviour
     private void OnDrawGizmos()
     {
         Gizmos.color = Color.blue;
+        Gizmos.DrawLine(new Vector3(transform.position.x, transform.position.y - 0.8f, transform.position.z), new Vector3(transform.position.x, transform.position.y - GroundCheckDistance, transform.position.z));
+        Gizmos.color = Color.green;
         Gizmos.DrawLine(new Vector3(transform.position.x, transform.position.y - 0.8f, transform.position.z), new Vector3(transform.position.x, transform.position.y - GroundCheckDistance, transform.position.z));
 
     }
